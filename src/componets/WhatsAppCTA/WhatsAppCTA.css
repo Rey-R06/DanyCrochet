@@ -1,0 +1,49 @@
+.whatsapp-cta {
+  padding: 100px 40px;
+
+  background: linear-gradient(135deg, var(--purple-700), var(--purple-900));
+
+  text-align: center;
+
+  color: white;
+}
+
+.cta-container {
+  max-width: 800px;
+
+  margin: auto;
+}
+
+.whatsapp-cta h2 {
+  font-size: 32px;
+
+  margin-bottom: 20px;
+}
+
+.whatsapp-cta p {
+  font-size: 18px;
+
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background: #25d366;
+
+  color: white;
+
+  padding: 15px 35px;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+
+  background: #1ebe5d;
+}

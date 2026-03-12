@@ -1,0 +1,26 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:var(--purple-50);
+  color:#E5E5E5;
+}
+
+:root{
+--purple-50:#F7F5FD;
+--purple-100:#F1EDFA;
+--purple-200:#E6DDF7;
+--purple-300:#D3C2F0;
+--purple-400:#AF8EE1;
+--purple-500:#A478DA;
+--purple-600:#955BCC;
+--purple-700:#8449B8;
+--purple-800:#6F3C9B;
+--purple-900:#5C337F;
+--purple-950:#3B2055;
+}
+
