@@ -1,16 +1,117 @@
-# React + Vite
+# 🧸 Tienda de Muñecos Crochet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio web desarrollado para mostrar y vender muñecos tejidos a mano (crochet).
+La página permite visualizar los productos disponibles y contactar directamente al vendedor mediante **WhatsApp** para realizar pedidos.
 
-Currently, two official plugins are available:
+Este proyecto fue desarrollado como práctica de **desarrollo web con React**, aplicando componentes reutilizables, diseño responsive y organización modular del proyecto.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+# 🚀 Tecnologías utilizadas
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+* **React**
+* **Vite**
+* **CSS**
+* **React Router**
+* **JavaScript**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 📂 Estructura del proyecto
+
+src/
+│
+├── components/
+│   ├── NavBar/
+│   ├── Footer/
+│   └── ProductCard/
+│
+├── pages/
+│   ├── Home/
+│   ├── Products/
+│   ├── GalleryPage/
+│   └── Contact/
+│
+├── data/
+│   └── products.js
+│
+├── router/
+│   └── enrutador.jsx
+│
+└── main.jsx
+
+---
+
+# ✨ Funcionalidades
+
+* Visualización de productos crochet
+* Tarjetas de productos reutilizables
+* Botón para comprar por **WhatsApp**
+* Página de **galería de productos**
+* Página de **contacto con formulario**
+* Diseño **responsive para móvil y escritorio**
+* Navegación entre páginas usando **React Router**
+
+---
+
+# 📱 Páginas del sitio
+
+### 🏠 Home
+
+Página principal de presentación del emprendimiento.
+
+### 🧸 Productos
+
+Muestra los muñecos disponibles utilizando el componente **ProductCard**.
+
+### 🖼 Galería
+
+Galería visual con fotos de los muñecos crochet.
+
+### 📞 Contacto
+
+Permite contactar al emprendimiento mediante:
+
+* WhatsApp
+* Instagram
+* Formulario de contacto
+
+---
+
+# 🛠 Instalación del proyecto
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/tuusuario/tu-repositorio.git
+```
+
+Entrar al proyecto:
+
+```bash
+cd tu-repositorio
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Ejecutar el proyecto:
+
+```bash
+npm run dev
+```
+
+---
+
+# 📌 Objetivo del proyecto
+
+Practicar desarrollo frontend moderno utilizando **React**, creando una aplicación estructurada con componentes reutilizables, rutas y diseño responsive.
+
+---
+
+# 👨‍💻 Autor
+
+Proyecto desarrollado por **[Tu Nombre]** como parte de su aprendizaje en **Desarrollo Web Full Stack**.
