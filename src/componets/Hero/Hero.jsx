@@ -31,7 +31,7 @@ function Hero() {
     >
       <div className="hero-overlay">
         <div className="hero-content">
-          <h1>Dany Crochet 🧶</h1>
+          <h1>Dany Crochet</h1>
 
           <p>Muñecos y detalles tejidos a mano con amor</p>
 

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
@@ -14,10 +15,10 @@ function Navbar() {
         <img src="/img/logo/logo.png" alt="Logo Dany Crochet" />
 
         <ul className={`nav-links ${menuOpen ? "active" : ""}`}>
-          <li onClick={handleLinkClick}>Inicio</li>
-          <li onClick={handleLinkClick}>Productos</li>
-          <li onClick={handleLinkClick}>Galería</li>
-          <li onClick={handleLinkClick}>Contacto</li>
+          <Link to="/"><li onClick={handleLinkClick}>Inicio</li></Link>
+          <Link to="/productos"><li onClick={handleLinkClick}>Productos</li></Link>
+          <Link to="/galeria"><li onClick={handleLinkClick}>Galería</li></Link>
+          <Link to="/contacto"><li onClick={handleLinkClick}>Contacto</li></Link>
         </ul>
 
         <button

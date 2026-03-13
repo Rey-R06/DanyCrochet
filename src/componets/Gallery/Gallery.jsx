@@ -6,10 +6,6 @@ function Gallery() {
     "/img/muñecos/m1.jpeg",
     "/img/muñecos/m1.jpeg",
     "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
   ];
 
   return (

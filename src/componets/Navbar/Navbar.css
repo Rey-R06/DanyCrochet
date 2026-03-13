@@ -1,6 +1,9 @@
 .navbar {
+  position: fixed;
   background: var(--purple-200);
   padding: 30px;
+  width: 100%;
+  z-index: 1;
 }
 
 .navbar-container {
@@ -34,6 +37,10 @@
 
 .nav-links li:hover {
   color: var(--purple-300);
+}
+
+.nav-links a{
+  text-decoration: none;
 }
 
 /* HAMBURGER */

@@ -1,0 +1,35 @@
+.gallery-page {
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 170px 20px 80px;
+
+  text-align: center;
+}
+
+.gallery-page h1 {
+  font-size: 2.5rem;
+
+  color: #d6a4ff;
+
+  margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+  color: #cfcfcf;
+
+  margin-bottom: 40px;
+}
+
+/* responsive */
+
+@media (max-width: 600px) {
+  .gallery-page h1 {
+    font-size: 2rem;
+  }
+
+  .gallery-page {
+    padding: 160px 15px 60px;
+  }
+}
