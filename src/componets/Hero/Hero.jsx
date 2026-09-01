@@ -18,7 +18,8 @@ function Hero() {
     return () => clearInterval(interval);
   }, []);
 
-  const phone = "573147855490";
+  const phone = "573145845498
+";
 
   const message = "Hola quiero información sobre los productos de Dany Crochet";
 
