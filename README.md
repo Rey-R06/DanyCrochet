@@ -1,16 +1,134 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🧶 DanyCrochet
 
-Currently, two official plugins are available:
+Sitio web desarrollado para mostrar y promocionar **muñecos tejidos a mano (crochet)**.
+La página permite explorar los productos disponibles y realizar pedidos fácilmente mediante **WhatsApp**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Este proyecto fue creado como práctica de **desarrollo web con React**, utilizando una estructura modular, componentes reutilizables y diseño responsive.
 
-## React Compiler
+---
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+# 🌐 Demo del proyecto
 
-## Expanding the ESLint configuration
+Repositorio:
+https://github.com/Rey-R06/DanyCrochet
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# 🚀 Tecnologías utilizadas
+
+* React
+* Vite
+* JavaScript
+* CSS
+* React Router DOM
+
+---
+
+# 📂 Estructura del proyecto
+
+```
+src
+│
+├── components
+│   ├── NavBar
+│   ├── Footer
+│   └── ProductCard
+│
+├── pages
+│   ├── Home
+│   ├── Products
+│   ├── GalleryPage
+│   └── Contact
+│
+├── data
+│   └── products.js
+│
+├── router
+│   └── enrutador.jsx
+│
+└── main.jsx
+```
+
+---
+
+# ✨ Funcionalidades
+
+✔ Visualización de productos tejidos a mano
+✔ Tarjetas de productos reutilizables
+✔ Botón para realizar pedidos por **WhatsApp**
+✔ Galería de imágenes de los productos
+✔ Página de contacto
+✔ Diseño **responsive para móvil y escritorio**
+✔ Navegación entre páginas usando **React Router**
+
+---
+
+# 📱 Páginas del sitio
+
+### 🏠 Home
+
+Página principal con presentación del emprendimiento.
+
+### 🧸 Productos
+
+Lista de productos crochet utilizando el componente **ProductCard**.
+
+### 🖼 Galería
+
+Sección visual donde se muestran imágenes de los muñecos tejidos.
+
+### 📞 Contacto
+
+Permite comunicarse con el emprendimiento mediante:
+
+* WhatsApp
+* Instagram
+* Formulario de contacto
+
+---
+
+# 🛠 Instalación del proyecto
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/Rey-R06/DanyCrochet.git
+```
+
+Entrar a la carpeta del proyecto:
+
+```bash
+cd DanyCrochet
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Ejecutar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+---
+
+# 🎯 Objetivo del proyecto
+
+Practicar desarrollo **Frontend con React**, aplicando:
+
+* Componentes reutilizables
+* Organización modular del código
+* Manejo de rutas
+* Diseño responsive
+* Integración con enlaces externos (WhatsApp)
+
+---
+
+# 👨‍💻 Autor
+
+Desarrollado por **Rey-R06**
+Estudiante de **Desarrollo de Software con enfoque en desarrollo web Full Stack**.

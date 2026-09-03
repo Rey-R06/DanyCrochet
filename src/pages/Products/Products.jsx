@@ -1,13 +1,13 @@
 import "./Products.css";
 import products from "../../data/products";
-import ProductCard from "../../componets/ProductCard/ProductsCard"
 import Navbar from "../../componets/NavBar/NavBar";
+import ProductCard from "../../componets/ProductCard/ProductsCard"
 import Footer from "../../componets/Footer/Footer";
 
 function Products() {
   return (
     <>
-    <Navbar />
+    <Navbar/>
     <section className="products-page">
       <h1>Nuestros Productos</h1>
 

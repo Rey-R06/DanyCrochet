@@ -20,6 +20,7 @@ function Hero() {
 
   const phone = "573145845498";
 
+
   const message = "Hola quiero información sobre los productos de Dany Crochet";
 
   const link = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
