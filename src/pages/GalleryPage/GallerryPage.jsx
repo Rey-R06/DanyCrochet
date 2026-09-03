@@ -6,6 +6,7 @@ import Gallery from "../../componets/Gallery/Gallery";
 function GalleryPage() {
   return (
     <>
+    
       <Navbar />
 
       <section className="gallery-page">
