@@ -1,12 +1,12 @@
 import "./GalleryPage.css";
-import Navbar from "../../componets/NavBar/NavBar";
+import Navbar from "../../componets/Navbar/NavBar";
 import Footer from "../../componets/Footer/Footer";
 import Gallery from "../../componets/Gallery/Gallery";
 
 function GalleryPage() {
   return (
     <>
-    
+
       <Navbar />
 
       <section className="gallery-page">

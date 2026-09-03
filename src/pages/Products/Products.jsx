@@ -1,6 +1,6 @@
 import "./Products.css";
 import products from "../../data/products";
-import Navbar from "../../componets/NavBar/NavBar";
+import Navbar from "../../componets/Navbar/NavBar";
 import ProductCard from "../../componets/ProductCard/ProductsCard"
 import Footer from "../../componets/Footer/Footer";
 

@@ -1,6 +1,6 @@
 import "./Contact.css";
 
-import Navbar from "../../componets/NavBar/NavBar";
+import Navbar from "../../componets/Navbar/NavBar";
 import Footer from "../../componets/Footer/Footer";
 
 
