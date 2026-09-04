@@ -2,10 +2,10 @@ import "./Gallery.css";
 
 function Gallery() {
   const images = [
+    "/img/prendas/prenda1.jpeg",
     "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
-    "/img/muñecos/m1.jpeg",
+    "/img/bolsos/bolso1.jpeg",
+    "/img/tops/tops1.jpeg",
   ];
 
   return (
